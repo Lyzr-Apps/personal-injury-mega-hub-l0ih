@@ -1,0 +1,74 @@
+{
+  "workflow_name": "PI Content Authority Engine",
+  "pattern": "manager-subagent-hybrid",
+  "created_at": "2026-02-20",
+  "agents": {
+    "strategy_coordinator": {
+      "agent_id": "6998f4fb5cb5d92ee525ed0d",
+      "name": "Strategy Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "managed_agents": [
+        "6998f4e5eede22c580c015ae",
+        "6998f4e6050f06981e3ef582",
+        "6998f4e61e2ec8b5186f7c73"
+      ],
+      "trigger": "Generate Content Strategy button"
+    },
+    "category_architect": {
+      "agent_id": "6998f4e5eede22c580c015ae",
+      "name": "Category Architect Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    "seo_metadata_agent": {
+      "agent_id": "6998f4e6050f06981e3ef582",
+      "name": "SEO Metadata Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    "pillar_page_agent": {
+      "agent_id": "6998f4e61e2ec8b5186f7c73",
+      "name": "Pillar Page Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    "cluster_strategy_agent": {
+      "agent_id": "6998f519eede22c580c015b2",
+      "name": "Cluster Strategy Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "trigger": "Generate Cluster System button"
+    },
+    "resource_page_agent": {
+      "agent_id": "6998f51aece90d200d5b8ef4",
+      "name": "Resource Page Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "trigger": "Generate Resource Page button"
+    }
+  },
+  "agent_ids": [
+    "6998f4fb5cb5d92ee525ed0d",
+    "6998f4e5eede22c580c015ae",
+    "6998f4e6050f06981e3ef582",
+    "6998f4e61e2ec8b5186f7c73",
+    "6998f519eede22c580c015b2",
+    "6998f51aece90d200d5b8ef4"
+  ]
+}

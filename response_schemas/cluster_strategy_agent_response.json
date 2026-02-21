@@ -1,0 +1,41 @@
+{
+  "agent_name": "Cluster Strategy Agent",
+  "agent_id": "6998f519eede22c580c015b2",
+  "description": "Generates the Phase 7 topical authority cluster system with 8-12 cluster topics per subcategory, internal linking maps, content briefs, keyword targets, and publishing sequence recommendations.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "subcategory": "string",
+    "cluster_topics": [
+      {
+        "topic_title": "string",
+        "content_brief": "string",
+        "target_keyword": "string",
+        "search_intent": "string",
+        "word_count_target": "string",
+        "internal_links": ["string"],
+        "priority": "string"
+      }
+    ],
+    "publishing_sequence": ["string"],
+    "linking_strategy": "string"
+  },
+  "example_response": {
+    "subcategory": "sample string",
+    "cluster_topics": [
+      {
+        "topic_title": "sample string",
+        "content_brief": "sample string",
+        "target_keyword": "sample string",
+        "search_intent": "sample string",
+        "word_count_target": "sample string",
+        "internal_links": ["sample string"],
+        "priority": "sample string"
+      }
+    ],
+    "publishing_sequence": ["sample string"],
+    "linking_strategy": "sample string"
+  }
+}

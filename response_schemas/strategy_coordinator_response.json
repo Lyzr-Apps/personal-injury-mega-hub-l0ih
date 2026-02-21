@@ -1,0 +1,71 @@
+{
+  "agent_name": "Strategy Coordinator",
+  "agent_id": "6998f4fb5cb5d92ee525ed0d",
+  "description": "Coordinates the category hierarchy, SEO metadata, and pillar page generation workflow. Routes the selected subcategory to specialized sub-agents and aggregates their outputs into a unified content strategy deliverable.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "category_hierarchy": {
+      "main_category": "string",
+      "subcategories": [
+        {
+          "name": "string",
+          "description": "string",
+          "keyword_target": "string"
+        }
+      ]
+    },
+    "seo_metadata": {
+      "title_tag": "string",
+      "meta_description": "string",
+      "h1_tag": "string",
+      "primary_keywords": ["string"],
+      "secondary_keywords": ["string"],
+      "search_intent": "string",
+      "schema_markup": "string"
+    },
+    "pillar_page": {
+      "page_title": "string",
+      "hero_section": "string",
+      "case_types_section": "string",
+      "common_injuries_section": "string",
+      "legal_process_section": "string",
+      "faq_section": "string",
+      "cta_section": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "category_hierarchy": {
+      "main_category": "sample string",
+      "subcategories": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "keyword_target": "sample string"
+        }
+      ]
+    },
+    "seo_metadata": {
+      "title_tag": "sample string",
+      "meta_description": "sample string",
+      "h1_tag": "sample string",
+      "primary_keywords": ["sample string"],
+      "secondary_keywords": ["sample string"],
+      "search_intent": "sample string",
+      "schema_markup": "sample string"
+    },
+    "pillar_page": {
+      "page_title": "sample string",
+      "hero_section": "sample string",
+      "case_types_section": "sample string",
+      "common_injuries_section": "sample string",
+      "legal_process_section": "sample string",
+      "faq_section": "sample string",
+      "cta_section": "sample string"
+    },
+    "summary": "sample string"
+  }
+}

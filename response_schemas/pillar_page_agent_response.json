@@ -1,0 +1,22 @@
+{
+  "agent_name": "Pillar Page Agent",
+  "agent_id": "6998f4e61e2ec8b5186f7c73",
+  "description": "Produces full-length pillar landing page content for PI subcategories.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "page_title": { "type": "string" },
+      "hero_section": { "type": "string" },
+      "case_types_section": { "type": "string" },
+      "common_injuries_section": { "type": "string" },
+      "legal_process_section": { "type": "string" },
+      "faq_section": { "type": "string" },
+      "cta_section": { "type": "string" },
+      "word_count_estimate": { "type": "string" }
+    },
+    "required": ["page_title", "hero_section", "case_types_section", "common_injuries_section", "legal_process_section", "faq_section", "cta_section", "word_count_estimate"]
+  }
+}

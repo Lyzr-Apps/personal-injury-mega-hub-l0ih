@@ -1,0 +1,23 @@
+{
+  "agent_name": "SEO Metadata Agent",
+  "agent_id": "6998f4e6050f06981e3ef582",
+  "description": "Generates comprehensive SEO metadata for PI subcategories.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title_tag": { "type": "string" },
+      "meta_description": { "type": "string" },
+      "h1_tag": { "type": "string" },
+      "primary_keywords": { "type": "array", "items": { "type": "string" } },
+      "secondary_keywords": { "type": "array", "items": { "type": "string" } },
+      "search_intent": { "type": "string" },
+      "schema_markup_recommendation": { "type": "string" },
+      "url_slug": { "type": "string" },
+      "canonical_notes": { "type": "string" }
+    },
+    "required": ["title_tag", "meta_description", "h1_tag", "primary_keywords", "secondary_keywords", "search_intent", "schema_markup_recommendation", "url_slug", "canonical_notes"]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "workflow_name": "PI Content Authority Engine",
+  "workflow_description": "AI-powered content generation and SEO strategy system for personal injury law firms using a hybrid Manager-Subagent + Independent Agent pattern.",
+  "pattern": "manager-subagent-hybrid",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input",
+      "description": "User selects a PI category and subcategory on the Dashboard"
+    },
+    {
+      "id": "strategy_coordinator",
+      "type": "Agent",
+      "label": "Strategy Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6998f4fb5cb5d92ee525ed0d",
+      "agent_type": "manager",
+      "trigger": "Generate Content Strategy button"
+    },
+    {
+      "id": "category_architect",
+      "type": "Agent",
+      "label": "Category Architect Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6998f4e5eede22c580c015ae",
+      "agent_type": "sub-agent",
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    {
+      "id": "seo_metadata_agent",
+      "type": "Agent",
+      "label": "SEO Metadata Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6998f4e6050f06981e3ef582",
+      "agent_type": "sub-agent",
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    {
+      "id": "pillar_page_agent",
+      "type": "Agent",
+      "label": "Pillar Page Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6998f4e61e2ec8b5186f7c73",
+      "agent_type": "sub-agent",
+      "parent_manager": "6998f4fb5cb5d92ee525ed0d"
+    },
+    {
+      "id": "review_strategy",
+      "type": "Conditional",
+      "label": "Review Strategy Output",
+      "nodeCategory": "conditional",
+      "description": "User reviews combined strategy output before proceeding"
+    },
+    {
+      "id": "cluster_strategy_agent",
+      "type": "Agent",
+      "label": "Cluster Strategy Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6998f519eede22c580c015b2",
+      "agent_type": "independent",
+      "trigger": "Generate Cluster System button"
+    },
+    {
+      "id": "review_clusters",
+      "type": "Conditional",
+      "label": "Review Clusters",
+      "nodeCategory": "conditional",
+      "description": "User reviews cluster topics and selects a resource topic"
+    },
+    {
+      "id": "resource_page_agent",
+      "type": "Agent",
+      "label": "Resource Page Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6998f51aece90d200d5b8ef4",
+      "agent_type": "independent",
+      "trigger": "Generate Resource Page button"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Content Output",
+      "nodeCategory": "end",
+      "description": "Complete PI content strategy with pillar page, clusters, and resource page"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "strategy_coordinator" },
+    { "source": "strategy_coordinator", "target": "category_architect" },
+    { "source": "strategy_coordinator", "target": "seo_metadata_agent" },
+    { "source": "strategy_coordinator", "target": "pillar_page_agent" },
+    { "source": "category_architect", "target": "review_strategy" },
+    { "source": "seo_metadata_agent", "target": "review_strategy" },
+    { "source": "pillar_page_agent", "target": "review_strategy" },
+    { "source": "review_strategy", "target": "cluster_strategy_agent" },
+    { "source": "cluster_strategy_agent", "target": "review_clusters" },
+    { "source": "review_clusters", "target": "resource_page_agent" },
+    { "source": "resource_page_agent", "target": "output_node" }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "agent_name": "Category Architect Agent",
+  "agent_id": "6998f4e5eede22c580c015ae",
+  "description": "Generates the top-level PI category hierarchy and expands each category into 10 case-generating subcategories.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "main_category": { "type": "string" },
+      "category_description": { "type": "string" },
+      "subcategories": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "description": { "type": "string" },
+            "keyword_target": { "type": "string" },
+            "search_volume_estimate": { "type": "string" },
+            "competition_level": { "type": "string" }
+          },
+          "required": ["name", "description", "keyword_target", "search_volume_estimate", "competition_level"]
+        }
+      }
+    },
+    "required": ["main_category", "category_description", "subcategories"]
+  }
+}

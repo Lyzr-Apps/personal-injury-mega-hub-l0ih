@@ -1,0 +1,49 @@
+{
+  "agent_name": "Resource Page Agent",
+  "agent_id": "6998f51aece90d200d5b8ef4",
+  "description": "Produces Phase 8 resource page content with educational content, downloadable asset suggestions, trust signals, and consultation CTAs following legal content standards.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "page_title": "string",
+    "introduction": "string",
+    "educational_content": "string",
+    "downloadable_assets": [
+      {
+        "asset_title": "string",
+        "asset_description": "string",
+        "asset_type": "string"
+      }
+    ],
+    "trust_signals": ["string"],
+    "consultation_cta": "string",
+    "faq_section": "string",
+    "seo_metadata": {
+      "title_tag": "string",
+      "meta_description": "string",
+      "primary_keyword": "string"
+    }
+  },
+  "example_response": {
+    "page_title": "sample string",
+    "introduction": "sample string",
+    "educational_content": "sample string",
+    "downloadable_assets": [
+      {
+        "asset_title": "sample string",
+        "asset_description": "sample string",
+        "asset_type": "sample string"
+      }
+    ],
+    "trust_signals": ["sample string"],
+    "consultation_cta": "sample string",
+    "faq_section": "sample string",
+    "seo_metadata": {
+      "title_tag": "sample string",
+      "meta_description": "sample string",
+      "primary_keyword": "sample string"
+    }
+  }
+}
